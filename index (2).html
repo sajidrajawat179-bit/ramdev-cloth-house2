@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ramdev Cloth House – Bikaner</title>
+<meta name="claude:search" content="Landing page for Ramdev Cloth House, a clothing store in Bikaner. Customers scan a QR code and tap buttons to leave a Google review, message the shop on WhatsApp or follow on Instagram. Warm maroon and gold design.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{
+  --bg1:#fff7ec;--bg2:#fde3c8;--card:#ffffff;--text:#3a1c14;--muted:#7a5a4d;
+  --maroon:#7b1e2b;--gold:#d99a2b;--shadow:0 10px 30px rgba(123,30,43,.15);
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg1:#1d0f12;--bg2:#2c1519;--card:#2a1a1d;--text:#fbeee2;--muted:#c9a99a;--shadow:0 10px 30px rgba(0,0,0,.5);}
+}
+:root[data-theme="dark"]{--bg1:#1d0f12;--bg2:#2c1519;--card:#2a1a1d;--text:#fbeee2;--muted:#c9a99a;--shadow:0 10px 30px rgba(0,0,0,.5);}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;color:var(--text);
+  background:linear-gradient(160deg,var(--bg1),var(--bg2));display:flex;justify-content:center;padding:20px 16px 40px}
+.wrap{width:100%;max-width:440px;animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero{text-align:center;padding:28px 20px 22px;border-radius:26px;color:#fff;box-shadow:var(--shadow);
+  background:radial-gradient(circle at 20% 0%,#a52a3a,var(--maroon) 60%);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;background:rgba(217,154,43,.25)}
+.logo{width:74px;height:74px;margin:0 auto 12px;border-radius:50%;background:var(--gold);display:grid;place-items:center;
+  font-size:34px;box-shadow:0 0 0 5px rgba(255,255,255,.25)}
+h1{font-size:1.65rem;letter-spacing:.3px}
+.tag{opacity:.9;font-size:.95rem;margin-top:4px}
+.rating{display:inline-flex;gap:8px;align-items:center;margin-top:14px;background:rgba(255,255,255,.16);padding:7px 14px;border-radius:99px;font-size:.9rem}
+.stars{color:#ffd45c;letter-spacing:2px}
+.lead{text-align:center;margin:22px 6px 14px;color:var(--muted);font-size:1rem;line-height:1.5}
+.btn{display:flex;align-items:center;gap:14px;padding:16px 18px;margin-bottom:14px;border-radius:18px;text-decoration:none;
+  background:var(--card);color:var(--text);box-shadow:var(--shadow);border:1px solid rgba(217,154,43,.25);
+  transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:scale(.98)}
+.ic{flex:none;width:50px;height:50px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.ic svg{width:26px;height:26px;fill:#fff}
+.g .ic{background:linear-gradient(135deg,#4285f4,#34a853)}
+.w .ic{background:#25d366}
+.i .ic{background:linear-gradient(45deg,#f9a03f,#e1306c,#7b3fe4)}
+.t b{display:block;font-size:1.05rem}.t span{font-size:.85rem;color:var(--muted)}
+.arrow{margin-left:auto;font-size:1.4rem;color:var(--gold)}
+.info{margin-top:20px;padding:18px;border-radius:18px;background:var(--card);box-shadow:var(--shadow);font-size:.92rem;line-height:1.6;color:var(--muted)}
+.info b{color:var(--text)}
+.info a{color:var(--maroon);font-weight:600}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .info a{color:var(--gold)}}
+:root[data-theme="dark"] .info a{color:var(--gold)}
+.foot{text-align:center;margin-top:18px;font-size:.8rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="hero">
+    <div class="logo">🧵</div>
+    <h1>Ramdev Cloth House</h1>
+    <p class="tag">Kote Gate, Bikaner</p>
+    <div class="rating"><span class="stars">★★★★★</span> 4.8 · 83 Google Reviews</div>
+  </section>
+
+  <p class="lead">Welcome! 🙏<br>Follow us, message us, or leave a review below.</p>
+
+  <a class="btn g" id="review" href="https://share.google/ch1HvnybHahrni55G" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.3 6.8L12 17.5 5.8 20.8l1.3-6.8-5-4.8 6.9-.9z"/></svg></span>
+    <span class="t"><b>Leave a Google Review</b><span>Your feedback means a lot to us ⭐</span></span><span class="arrow">›</span>
+  </a>
+
+  <a class="btn w" id="wa" href="#" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.600-.1l1.800.9c.3.1.5.2.5.3.1.100.1.600-.1 1.200z"/></svg></span>
+    <span class="t"><b>Message us on WhatsApp</b><span>Ask about orders, prices or availability</span></span><span class="arrow">›</span>
+  </a>
+
+  <a class="btn i" id="ig" href="https://www.instagram.com/thefashionjogger?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3zm5 3.500A4.500 4.500 0 1112 16.500 4.500 4.500 0 0112 7.500zm0 2A2.500 2.500 0 1014.500 12 2.500 2.500 0 0012 9.500zM17.500 6a1 1 0 110 2 1 1 0 010-2z"/></svg></span>
+    <span class="t"><b>Follow us on Instagram</b><span>See new collections & offers</span></span><span class="arrow">›</span>
+  </a>
+
+  <section class="info">
+    <p><b>📍 Address:</b> Kote Gate Rd, Satta Bazaar, Kote Gate, Bikaner, Rajasthan 334001</p>
+    <p><b>🕒 Hours:</b> Open · Closes 8:30 PM</p>
+    <p><b>📞 Phone:</b> <a href="tel:+919598455826">095984 55826</a></p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Ramdev+Cloth+House+Kote+Gate+Bikaner" target="_blank" rel="noopener">Get directions on Google Maps →</a></p>
+  </section>
+
+  <p class="foot">🛍️ In-store shopping · Delivery available<br>© Ramdev Cloth House</p>
+</main>
+<script>
+(function(){
+  var number = "919598455826";
+  var msg = "Hello! I would like to know more about Ramdev Cloth House.";
+  document.getElementById("wa").href = "https://wa.me/" + number + "?text=" + encodeURIComponent(msg);
+})();
+</script>
+</body>
+</html>
